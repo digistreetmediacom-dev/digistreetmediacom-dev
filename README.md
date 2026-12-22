@@ -18,3 +18,7 @@ DigiStreet Media is a digital marketing agency based in Noida. We help brands ge
 We work from Noida, New Delhi and Rochester, New York. Our teams look at the technical side first, including crawl paths, indexing, site speed and schema. Then we build content that answers the questions your buyers ask.
 
 **Want to know what to fix first? [Contact us for a free SEO audit](https://digistreetmedia.com/contact/).**
+
+## Latest from our blog
+
+- [Technical SEO Checklist for Developers Before Launch](blog/technical-seo-checklist-for-developers.md)
