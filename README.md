@@ -21,4 +21,5 @@ We work from Noida, New Delhi and Rochester, New York. Our teams look at the tec
 
 ## Latest from our blog
 
+- [Website vs Web Application: What Does Your Business Need?](blog/website-vs-web-application.md)
 - [Technical SEO Checklist for Developers Before Launch](blog/technical-seo-checklist-for-developers.md)
