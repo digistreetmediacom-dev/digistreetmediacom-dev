@@ -1,16 +1,18 @@
-## Hi there 👋
+**[Website Development](https://digistreetmedia.com/services/website-development-india/) | [Digital Marketing](https://digistreetmedia.com/services/) | [SEO Services](https://digistreetmedia.com/services/seo-services/)**
 
-<!--
-**digistreetmediacom-dev/digistreetmediacom-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## DigiStreet Media
 
-Here are some ideas to get you started:
+DigiStreet Media is a digital marketing agency based in Noida. We help brands get found on Google and in AI answers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What we do
+
+- [SEO services](https://digistreetmedia.com/services/seo-services/)
+- [Answer Engine Optimization (AEO)](https://digistreetmedia.com/aeo-services-company-in-india/)
+- [Generative Engine Optimization (GEO)](https://digistreetmedia.com/generative-engine-optimization-india/)
+- [Performance marketing](https://digistreetmedia.com/performance-marketing-agency/)
+- [Social media marketing](https://digistreetmedia.com/services/social-media-marketing/)
+- [Website development](https://digistreetmedia.com/services/website-development-india/)
+
+We work from Noida, New Delhi and Rochester, New York. Our teams look at the technical side first, including crawl paths, indexing, site speed and schema. Then we build content that answers the questions your buyers ask.
+
+**Want to know what to fix first? [Contact us for a free SEO audit](https://digistreetmedia.com/contact/).**
